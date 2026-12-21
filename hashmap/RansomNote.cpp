@@ -27,7 +27,7 @@ class RansomeNote{
 };
 int main(){
     RansomeNote r;
-    cout<<sr.canConstruct("aaaa", "aabba")<<endl;
+    cout<<r.canConstruct("aaaa", "aabba")<<endl;
     return 0;
     
 }
